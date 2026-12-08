@@ -49,7 +49,7 @@ $env:FLUTTER_STORAGE_BASE_URL="https://storage.flutter-io.cn"
 - 变量名: `FLUTTER_STORAGE_BASE_URL`
 - 变量值: `https://storage.flutter-io.cn`
 
-## 参考 resources
+## 参考
 
 - 官方文档：`https://flutter.dev/docs`
 - 中文文档：`https://flutter.cn/docs`

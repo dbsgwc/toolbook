@@ -18,8 +18,6 @@ nvm -v
 
 | 命令 | 说明 | 示例 |
 | --- | --- | --- |
-| 命令 | 说明 | 示例 |
-| --- | --- | --- |
 | `nvm list` | 查看本机已安装版本 | `nvm list` |
 | `nvm list available` | 查看可安装版本（含 LTS 标记） | `nvm list available` |
 | `nvm install <ver>` | 安装指定版本 | `nvm install 18.19.1` |

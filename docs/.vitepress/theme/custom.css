@@ -5,23 +5,36 @@
   margin: 24px 0 8px;
 }
 
+.vp-doc .home-card,
 .home-card {
+  display: block;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
   padding: 16px;
   background: var(--vp-c-bg-soft);
-  transition: border-color 0.2s ease, transform 0.1s ease, background 0.2s ease;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.15s ease, background-color 0.2s ease;
 }
 
+.vp-doc .home-card:hover,
 .home-card:hover {
   border-color: var(--vp-c-brand-1);
   transform: translateY(-2px);
   background: var(--vp-c-bg);
+  text-decoration: none;
+}
+
+.vp-doc .home-card:focus-visible,
+.home-card:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
 }
 
 .home-card h3 {
   margin: 0 0 8px;
   font-size: 16px;
+  color: var(--vp-c-text-1);
 }
 
 .home-card p {
@@ -29,7 +42,6 @@
   color: var(--vp-c-text-2);
   font-size: 13px;
 }
-
 
 .friend-links {
   margin: 16px;
@@ -52,4 +64,20 @@
   text-decoration: underline;
 }
 
+.friend-links a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
 
+@media (prefers-reduced-motion: reduce) {
+  .vp-doc .home-card,
+  .home-card {
+    transition: none;
+  }
+
+  .vp-doc .home-card:hover,
+  .home-card:hover {
+    transform: none;
+  }
+}

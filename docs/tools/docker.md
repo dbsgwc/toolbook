@@ -136,7 +136,7 @@ docker compose down
 FROM node:20-alpine AS builder
 WORKDIR /app
 COPY package*.json ./
-RUN npm ci --omit=dev=false
+RUN npm ci
 COPY . .
 RUN npm run build
 
@@ -330,13 +330,15 @@ services:
     container_name: redis
     restart: unless-stopped
     command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
+    environment:
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
     volumes:
       - redis-data:/data
       - ./redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
     networks:
       - app-net
     healthcheck:
-      test: ["CMD", "redis-cli", "ping"]
+      test: ["CMD-SHELL", "redis-cli -a \"$REDIS_PASSWORD\" ping | grep -q PONG"]
       interval: 30s
       timeout: 3s
       retries: 5
@@ -344,7 +346,7 @@ services:
   api:
     image: repo/myapp:1.0
     environment:
-      - REDIS_URL=redis://:$(REDIS_PASSWORD)@redis:6379/0
+      - REDIS_URL=redis://:${REDIS_PASSWORD}@redis:6379/0
     depends_on:
       redis:
         condition: service_healthy

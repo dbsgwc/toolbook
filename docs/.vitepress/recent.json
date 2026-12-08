@@ -1,27 +1,42 @@
 {
   "items": [
     {
-      "title": "DOCKER",
+      "title": "技术选型清单",
+      "link": "/guide/stack",
+      "updatedAt": "2026-12-08T14:25:20+08:00"
+    },
+    {
+      "title": "Nginx 速查",
+      "link": "/tools/nginx",
+      "updatedAt": "2026-02-25T11:04:21+08:00"
+    },
+    {
+      "title": "密码生成器",
+      "link": "/tools/password",
+      "updatedAt": "2026-02-25T11:04:21+08:00"
+    },
+    {
+      "title": "Flutter 速查",
+      "link": "/tools/flutter",
+      "updatedAt": "2026-02-17T16:39:45+08:00"
+    },
+    {
+      "title": "Docker 速查",
       "link": "/tools/docker",
       "updatedAt": "2025-08-29T22:14:41+08:00"
     },
     {
-      "title": "PNPM",
-      "link": "/tools/pnpm",
-      "updatedAt": "2025-08-29T16:55:58+08:00"
-    },
-    {
-      "title": "GIT",
+      "title": "Git 速查",
       "link": "/tools/git",
       "updatedAt": "2025-08-29T16:55:58+08:00"
     },
     {
-      "title": "NVM",
+      "title": "NVM 速查",
       "link": "/tools/nvm",
       "updatedAt": "2025-08-29T16:55:58+08:00"
     },
     {
-      "title": "PM2",
+      "title": "PM2 速查",
       "link": "/tools/pm2",
       "updatedAt": "2025-08-29T16:55:58+08:00"
     }

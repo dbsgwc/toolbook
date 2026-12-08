@@ -1,8 +1,12 @@
 {
   "name": "devtools-cheat-sheet",
   "version": "1.0.0",
+  "private": true,
   "type": "module",
-  "main": "index.js",
+  "description": "ToolBook — 开源命令速查小册（VitePress）",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "docs:dev": "node docs/.vitepress/scripts/gen-recent.mjs && vitepress dev docs",
     "docs:build": "node docs/.vitepress/scripts/gen-recent.mjs && vitepress build docs",
@@ -11,7 +15,6 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
-  "description": "",
   "devDependencies": {
     "vitepress": "^1.6.4"
   }

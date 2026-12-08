@@ -1,6 +1,6 @@
 ## ToolBook — 开源命令速查小册
 
-一个由 VitePress 驱动的开源命令速查小册，收录 PM2 / Docker / NVM / Git / PNPM 等常用工具的高频命令与实践，帮你快速查找与复制使用。
+一个由 VitePress 驱动的开源命令速查小册，收录 PM2 / Docker / Nginx / NVM / Git / PNPM / Flutter 等常用工具的高频命令与实践，并提供本地密码生成器等实用小工具，帮你快速查找与复制使用。
 
 - 在线预览: `https://toolbook.wat.ink`
 - 源码仓库: `https://github.com/dbsgwc/toolbook`
@@ -55,13 +55,21 @@ npm run docs:preview
 ```
 docs/
   index.md
-  guide/stack.md
+  components/
+    PasswordGenerator.vue
+  guide/
+    stack.md
   tools/
-    pm2.md docker.md nvm.md git.md pnpm.md
+    pm2.md docker.md nginx.md nvm.md git.md pnpm.md flutter.md password.md
   .vitepress/
     config.ts
-    public/CNAME
-    scripts/gen-recent.mjs
+    public/
+      CNAME
+      favicon.ico
+    scripts/
+      gen-recent.mjs
+    theme/
+      index.ts custom.css recent-list.vue
 ```
 
 ### 部署（简要）
