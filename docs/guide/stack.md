@@ -44,6 +44,8 @@ title: 技术选型清单
 
 ## 桌面端应用
 - **Electron**：生态成熟、前端友好
+  - 推荐搭配：**electron-vite + React + Fluent UI v9**（Vite 构建体验好、贴合 Windows 原生桌面风格）
+  - 适用：跨平台桌面应用、效率/工具类客户端
   - 注意：体积较大、资源占用偏高
 
 ## 移动端应用
@@ -70,7 +72,7 @@ title: 技术选型清单
 - 小程序：uni-app（unibest）
 - H5：Tailwind（或 uni-app H5 若需复用）
 - 后端服务：Gin（单体）、Go-Zero（微服务）
-- 桌面：Electron
+- 桌面：Electron（electron-vite + React + Fluent UI v9）
 - 移动：Flutter
 - Git 服务：Gitea（需私有部署）
 - 镜像仓库：Harbor
